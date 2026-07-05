@@ -1,0 +1,292 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="QskmTXGW-lclkew6wHvZ">
+    <mxGraphModel dx="2633" dy="2275" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="IJVl1M2uJOB6gdvLtYo9-1" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Врач или администратор" vertex="1">
+          <mxGeometry height="50" width="100" x="90" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="IJVl1M2uJOB6gdvLtYo9-6" edge="1" parent="1" source="IJVl1M2uJOB6gdvLtYo9-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IJVl1M2uJOB6gdvLtYo9-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IJVl1M2uJOB6gdvLtYo9-2" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Проверка регистрации пациента в системе" vertex="1">
+          <mxGeometry height="100" width="100" x="330" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="IJVl1M2uJOB6gdvLtYo9-4" edge="1" parent="1" source="IJVl1M2uJOB6gdvLtYo9-1" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="IJVl1M2uJOB6gdvLtYo9-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="440" as="sourcePoint" />
+            <mxPoint x="290" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IJVl1M2uJOB6gdvLtYo9-5" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=left;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" value="" vertex="1">
+          <mxGeometry height="30" width="100" x="580" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1. Запись пациента" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сохранение записи в Excel файл учета записи пациентов" vertex="1">
+          <mxGeometry height="30" width="110" x="580" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-3" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Врач заполняет медкарту" vertex="1">
+          <mxGeometry height="50" width="100" x="85" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-4" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="6vYlZXPytpc-HgHJFnu5-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-5" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="В ходе приема валидирует анамнез пациента и заполняет медкарту" vertex="1">
+          <mxGeometry height="100" width="100" x="325" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-6" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-3" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="235" y="625" as="sourcePoint" />
+            <mxPoint x="285" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-7" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=left;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" value="" vertex="1">
+          <mxGeometry height="30" width="100" x="575" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2. Ведение медкарты" vertex="1">
+          <mxGeometry height="30" width="60" x="85" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сохранение записи в Excel файл медкарта" vertex="1">
+          <mxGeometry height="30" width="60" x="605" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-11" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Администратор" vertex="1">
+          <mxGeometry height="50" width="100" x="85" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-12" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-13" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Проверка медкарты заполненной на этапе 2.&amp;nbsp;" vertex="1">
+          <mxGeometry height="100" width="100" x="270" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-14" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-11" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="235" y="825" as="sourcePoint" />
+            <mxPoint x="285" y="775" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-15" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=left;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" value="" vertex="1">
+          <mxGeometry height="30" width="100" x="575" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="3. Расчет оказанных услуг" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сохранение записи в Excel файл стоимости оказания услуг" vertex="1">
+          <mxGeometry height="30" width="155" x="547.5" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-19" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="570" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-18" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Расчет стоимости услуг с учетом программы лояльности и выставление счета" vertex="1">
+          <mxGeometry height="100" width="100" x="425" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-20" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Врач" vertex="1">
+          <mxGeometry height="50" width="100" x="85" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-21" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-31" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-22" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Проверка анализов с уточнением диагноза" vertex="1">
+          <mxGeometry height="100" width="100" x="270" y="795" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-23" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-20" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="235" y="980" as="sourcePoint" />
+            <mxPoint x="285" y="930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-24" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=left;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" value="" vertex="1">
+          <mxGeometry height="30" width="100" x="575" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4. Учет анализов" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сохранение записи в PDF или Excel файла анализов" vertex="1">
+          <mxGeometry height="30" width="115" x="567.5" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-28" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Актуализация медкарты (DFD-2)" vertex="1">
+          <mxGeometry height="100" width="100" x="590" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-30" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-29" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Лаборатория" vertex="1">
+          <mxGeometry height="50" width="100" x="-50" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-33" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Кассир" vertex="1">
+          <mxGeometry height="50" width="100" x="85" y="1115" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-44" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-35" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Принимает платеж пациента через кассовый аппарат. Ожидает ответ Банка" vertex="1">
+          <mxGeometry height="100" width="100" x="230" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-36" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-33" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-35" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="235" y="1275" as="sourcePoint" />
+            <mxPoint x="285" y="1225" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-37" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=left;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" value="" vertex="1">
+          <mxGeometry height="30" width="100" x="575" y="1125" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="5. Проведение платежей" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сохраняет запись в 1С Бухгалтерия" vertex="1">
+          <mxGeometry height="30" width="60" x="605" y="1075" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-41" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80.00000000000023" y="1140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-40" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Пациент" vertex="1">
+          <mxGeometry height="50" width="100" x="-50" y="1115" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-45" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-43" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Кассовые аппарат передает данные о статусе платежа&amp;nbsp; интегрированную систему 1С Бухгалтерия&amp;nbsp;" vertex="1">
+          <mxGeometry height="140" width="140" x="370" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-47" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Бухгалтер" vertex="1">
+          <mxGeometry height="50" width="100" x="85" y="1285" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-48" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-51">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="1310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-49" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Осуществление планового бухгалтерского учета и расчета налогов" vertex="1">
+          <mxGeometry height="100" width="100" x="313.5" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-50" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-47" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-49" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="235" y="1445" as="sourcePoint" />
+            <mxPoint x="285" y="1395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-51" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=left;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" value="" vertex="1">
+          <mxGeometry height="30" width="100" x="575" y="1295" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="6. Бухгалтерский учет" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сохраняет запись в 1С Бухгалтерия" vertex="1">
+          <mxGeometry height="30" width="60" x="605" y="1245" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-62" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="237.50000000000023" y="1477.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-60" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="1С Бухгалтерия" vertex="1">
+          <mxGeometry height="50" width="100" x="82.5" y="1452.5" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="7. Учет ТМЦ" vertex="1">
+          <mxGeometry height="30" width="60" x="97.5" y="1412.5" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-66" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-64">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="1478" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-70" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-67">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-63" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Прием и обработка данных из интегрированной системы 1С Бухгалтерия для анализа расхода ТМЦ" vertex="1">
+          <mxGeometry height="155" width="150" x="237.5" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-64" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=left;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" value="" vertex="1">
+          <mxGeometry height="30" width="100" x="565" y="1462.5" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сохраняет запись в 1С Торговля и склад" vertex="1">
+          <mxGeometry height="30" width="60" x="595" y="1412.5" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-71" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="1500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-67" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Заказ Израсходованных ТМЦ" vertex="1">
+          <mxGeometry height="100" width="100" x="262.5" y="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-69" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-67">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-68" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Работник склада" vertex="1">
+          <mxGeometry height="50" width="100" x="262.5" y="1754" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-76" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="(Следует шифровать)" vertex="1">
+          <mxGeometry height="30" width="60" x="690" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-78" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="(Следует шифровать)" vertex="1">
+          <mxGeometry height="30" width="60" x="720" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-80" parent="1" style="html=1;dashed=0;whiteSpace=wrap;" value="Врач или администратор" vertex="1">
+          <mxGeometry height="50" width="100" x="90" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-81" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="6vYlZXPytpc-HgHJFnu5-84">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-105" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-97">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-82" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Заведение медкарты и профиля пользователя" vertex="1">
+          <mxGeometry height="100" width="100" x="330" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-83" edge="1" parent="1" source="6vYlZXPytpc-HgHJFnu5-80" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6vYlZXPytpc-HgHJFnu5-82" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="165" as="sourcePoint" />
+            <mxPoint x="290" y="115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-84" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=left;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" value="" vertex="1">
+          <mxGeometry height="30" width="100" x="580" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-85" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0. Регистрация пациента" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-86" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сохранение записи в Excel файл медкарты" vertex="1">
+          <mxGeometry height="30" width="110" x="580" y="-35" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-97" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=left;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];" value="" vertex="1">
+          <mxGeometry height="30" width="100" x="580" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-98" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Сохранение записи в Excel файл пациенты" vertex="1">
+          <mxGeometry height="30" width="110" x="580" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-99" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="(Следует шифровать)" vertex="1">
+          <mxGeometry height="30" width="60" x="702.5" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-101" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="(Следует шифровать)" vertex="1">
+          <mxGeometry height="30" width="60" x="702.5" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-102" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="(Следует обезличивать, идентифицировать по UUID)" vertex="1">
+          <mxGeometry height="30" width="60" x="710" y="1115" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-103" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="(Следует обезличивать, идентифицировать по UUID)" vertex="1">
+          <mxGeometry height="30" width="60" x="710" y="1290" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-104" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="(Следует обезличивать, идентифицировать по UUID)" vertex="1">
+          <mxGeometry height="30" width="60" x="730" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-106" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="(Следует обезличивать, идентифицировать по UUID)" vertex="1">
+          <mxGeometry height="30" width="60" x="720" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="6vYlZXPytpc-HgHJFnu5-107" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Теги:&lt;div&gt;1. Журнал записи&lt;br&gt;2. Профиль клиента&lt;/div&gt;&lt;div&gt;3. Медкарта&lt;/div&gt;&lt;div&gt;4.Счета клиентов&lt;/div&gt;&lt;div&gt;5. Платежи&lt;/div&gt;&lt;div&gt;6. Анализы&lt;/div&gt;&lt;div&gt;7. ТМЦ&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="240" x="-320" y="15" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
